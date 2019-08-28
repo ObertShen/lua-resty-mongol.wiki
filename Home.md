@@ -7,4 +7,7 @@ Next Plan:
 + fix find method bug !!!
 
 ```
-col:find({}, {_id=0}, 0) 
+col:find({}, {_id=0}, 0)
+
+will return less records than all records.
+```
